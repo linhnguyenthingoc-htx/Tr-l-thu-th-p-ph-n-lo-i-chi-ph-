@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý Thu thập và Phân loại Chi phí",
+  "description": "Trợ lý thông minh tự động trích xuất thông tin, phân loại danh mục chi phí từ chứng từ và cập nhật trực tiếp lên Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
